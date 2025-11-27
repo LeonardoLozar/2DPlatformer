@@ -13,6 +13,12 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Header Files\2DPlatformer">
+      <UniqueIdentifier>{fefb0180-b9dd-44bc-b549-9bd49e255e82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\2dPlaformer">
+      <UniqueIdentifier>{a5f1f072-86ac-4420-aae9-bce98668ae31}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="app.rc">
@@ -26,6 +32,21 @@
     <ClInclude Include="pch.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Entity.h">
+      <Filter>Header Files\2DPlatformer</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Header Files\2DPlatformer</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Header Files\2DPlatformer</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprite.h">
+      <Filter>Header Files\2DPlatformer</Filter>
+    </ClInclude>
+    <ClInclude Include="SpritesData.h">
+      <Filter>Header Files\2DPlatformer</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="2DPlatformer.cpp">
@@ -36,6 +57,21 @@
     </ClCompile>
     <ClCompile Include="pch.cpp">
       <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Entity.cpp">
+      <Filter>Resource Files\2dPlaformer</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Resource Files\2dPlaformer</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Resource Files\2dPlaformer</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite.cpp">
+      <Filter>Resource Files\2dPlaformer</Filter>
+    </ClCompile>
+    <ClCompile Include="SpritesData.cpp">
+      <Filter>Resource Files\2dPlaformer</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
